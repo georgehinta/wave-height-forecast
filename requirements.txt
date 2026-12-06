@@ -1,0 +1,9 @@
+# Python 3.11+ (I ran it on 3.13)
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+requests

@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
-data/
+data/*
+!data/README.md
 ndbc_data/
 models/*.pkl
 results/detailed_results.csv
