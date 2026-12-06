@@ -1,0 +1,21 @@
+================================================================================
+WAVE HEIGHT PREDICTION EVALUATION REPORT
+generated: 2025-08-13 16:53:36
+================================================================================
+
+TEST PERIOD: 2024
+MODELS EVALUATED: 1
+
+MODEL PERFORMANCE:
+--------------------------------------------------
+LINEAR_REGRESSION *** BEST ***:
+  RMSE: 0.1554 m
+  MAE:  0.0945 m
+  R²:   0.9834
+  MAPE: 4.64%
+
+KEY RESULTS:
+--------------------
+- best model: LINEAR_REGRESSION
+- prediction accuracy: R² = 0.9834
+- average error: 0.0945 meters

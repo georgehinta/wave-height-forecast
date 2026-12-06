@@ -1,0 +1,24 @@
+ADVANCED STATISTICAL ANALYSIS REPORT
+==================================================
+
+SEASONAL ANALYSIS:
+- seasonal differences significant: p = 0.0000
+- highest waves month: 1
+- lowest waves month: 8
+- most variable month: 12
+
+EXTREME EVENTS:
+- threshold (95th percentile): 4.02 m
+- total extreme events: 7880
+- tonthly distribution significance: p = 0.0000
+
+CROSS-VALIDATION:
+- mean CV RMSE: 0.1376 ± 0.0291
+- CV coefficient of variation: 0.212
+
+TOP 5 MOST IMPORTANT FEATURES:
+1. water_temp_c_roll_3h_min: 8.6173
+2. water_temp_c_roll_3h_max: 4.7139
+3. wave_height_m: 1.8804
+4. water_temp_c_roll_6h_min: 1.0018
+5. air_temp_c_roll_6h_min: 0.6856

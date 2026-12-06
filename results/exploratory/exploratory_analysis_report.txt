@@ -1,0 +1,41 @@
+COMPREHENSIVE EXPLORATORY DATA ANALYSIS REPORT
+======================================================================
+
+DATASET OVERVIEW:
+--------------------
+total observations: 940,161
+variables: 16
+date range: 2022-01-01 00:00:00 to 2024-12-31 23:50:00
+stations: 7
+missing data: 308,728 values
+
+KEY FINDINGS:
+---------------
+wave Height Statistics:
+  mean: 1.86 m
+  median: 1.64 m
+  standard deviation: 1.05 m
+  maximum: 11.24 m
+  95th percentile: 3.90 m
+
+temporal Patterns:
+  highest waves typically in month: 1
+  lowest waves typically in month: 8
+  seasonal variation significant: See ANOVA results
+
+geographic Patterns:
+  highest average waves: station 46001
+  most variable conditions: station 42020
+
+HYPOTHESIS TEST RESULTS:
+-------------------------
+wind-wave relationship:
+  coefficient: 0.1034
+  p-value: 0.0000
+  significant: True
+
+pressure-Wave Relationship:
+  correlation: -0.2150
+  p-value: 0.0000
+  significantly negative: True
+

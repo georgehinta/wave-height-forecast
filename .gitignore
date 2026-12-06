@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/
+ndbc_data/
+models/*.pkl
+results/detailed_results.csv
+*.docx
+.venv/
+venv/
+.DS_Store
