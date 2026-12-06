@@ -11,6 +11,7 @@ The model trained on 2022 and 2023 and was tested on all of 2024, a year it neve
 - Linear regression: **RMSE 0.155 m**, MAE 0.095 m, **R² 0.983** on 2024.
 - Adding squared terms and interactions for the top variables scored about the same (RMSE 0.154 m), so I kept the simpler model.
 - Waves are clearly bigger in winter. An ANOVA across seasons gave p < 0.001, and the biggest 5% of waves (above 4.02 m) were mostly in December and January.
+- The report in `report/` quotes R² 0.86 and RMSE 0.42 m. Those came from an earlier run, before I tightened up the code. The numbers above are what the code in this repo produces.
 - **A check I added later (December 2026):** waves change slowly, so I compared the model with simply guessing "same as an hour ago". On the same 2024 rows that guess gets RMSE 0.192 m and the model gets 0.150 m, so the model cuts the error by about a fifth. Most of the high R² comes from that slow change, and the features add the rest.
 
 ## What I did
@@ -61,3 +62,7 @@ Run the scripts from the repo root. Step 1 downloads about 12 MB from NOAA, and 
 ---
 
 Python · pandas · scikit-learn · statsmodels · matplotlib · seaborn · CMPT 353, Summer 2025 · Data: [NOAA National Data Buoy Center](https://www.ndbc.noaa.gov/)
+
+How AI was used: Claude helped me structure the code.
+
+MIT License, see [LICENSE](LICENSE).
