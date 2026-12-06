@@ -1,6 +1,6 @@
 # Python 3.11+ (I ran it on 3.13)
 numpy
-pandas
+pandas>=2.0,<3.0     # the code uses options pandas 3 removed
 scipy
 scikit-learn
 statsmodels
